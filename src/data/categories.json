@@ -1,0 +1,27 @@
+[
+ {
+  "name": "Artikel",
+  "slug": "artikel",
+  "count": 7
+ },
+ {
+  "name": "Berita Dinas",
+  "slug": "berita-dinas",
+  "count": 9
+ },
+ {
+  "name": "Inspirasi",
+  "slug": "inspirasi",
+  "count": 2
+ },
+ {
+  "name": "Nasional",
+  "slug": "nasional",
+  "count": 1
+ },
+ {
+  "name": "Olahraga",
+  "slug": "olahraga",
+  "count": 1
+ }
+]

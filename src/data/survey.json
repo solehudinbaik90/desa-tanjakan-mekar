@@ -1,0 +1,272 @@
+{
+ "title": "Lembar Quisioner",
+ "intro": "",
+ "questions": [
+  {
+   "q": "Bagaimana pendapat Saudara tentang kesesuaian persyaratan pelayanan dengan jenis pelayanannya",
+   "options": [
+    {
+     "value": 1,
+     "label": "Tidak sesuai"
+    },
+    {
+     "value": 2,
+     "label": "Kurang sesuai"
+    },
+    {
+     "value": 3,
+     "label": "Sesuai"
+    },
+    {
+     "value": 4,
+     "label": "Sangat Sesuai"
+    }
+   ]
+  },
+  {
+   "q": "Bagaimana pemahaman Saudara tentang kemudahan prosedur pelayanan di unit ini.",
+   "options": [
+    {
+     "value": 1,
+     "label": "Tidak Mudah"
+    },
+    {
+     "value": 2,
+     "label": "Kurang Mudah"
+    },
+    {
+     "value": 3,
+     "label": "Mudah"
+    },
+    {
+     "value": 4,
+     "label": "Sangat Mudah"
+    }
+   ]
+  },
+  {
+   "q": "Bagaimana pendapat saudara tentang kecepatan pelayanan di unit ini",
+   "options": [
+    {
+     "value": 1,
+     "label": "Tidak Tepat Waktu"
+    },
+    {
+     "value": 2,
+     "label": "Kadang Tepat waktu"
+    },
+    {
+     "value": 3,
+     "label": "Banyak Tepat Waktu"
+    },
+    {
+     "value": 4,
+     "label": "Selalu Tepat Waktu"
+    }
+   ]
+  },
+  {
+   "q": "Bagaimana pendapat saudara tentang kewajaran biaya / tarif dalam pelayanan",
+   "options": [
+    {
+     "value": 1,
+     "label": "Sangat Mahal"
+    },
+    {
+     "value": 2,
+     "label": "Cukup Mahal"
+    },
+    {
+     "value": 3,
+     "label": "Murah"
+    },
+    {
+     "value": 4,
+     "label": "Gratis"
+    }
+   ]
+  },
+  {
+   "q": "Bagaimana pendapat saudara tentang kesesuaian hasil pelayanan yang diberikan dan diterima dengan waktu yang ditetapkan",
+   "options": [
+    {
+     "value": 1,
+     "label": "Tidak Sesuai"
+    },
+    {
+     "value": 2,
+     "label": "Kadang Sesuai"
+    },
+    {
+     "value": 3,
+     "label": "Sesuai"
+    },
+    {
+     "value": 4,
+     "label": "Sangat Sesuai"
+    }
+   ]
+  },
+  {
+   "q": "Bagaimana pendapat saudara tentang kemampuan petugas dalam memberi pelayanan",
+   "options": [
+    {
+     "value": 1,
+     "label": "Tidak Mampu"
+    },
+    {
+     "value": 2,
+     "label": "Kurang Mampu"
+    },
+    {
+     "value": 3,
+     "label": "Mampu"
+    },
+    {
+     "value": 4,
+     "label": "Sangat Mampu"
+    }
+   ]
+  },
+  {
+   "q": "Bagaimana pendapat saudara tentang penanganan pengaduan,saran dan masukan pelayanan yang diberikan",
+   "options": [
+    {
+     "value": 1,
+     "label": "Tidak Baik"
+    },
+    {
+     "value": 2,
+     "label": "Kurang Baik"
+    },
+    {
+     "value": 3,
+     "label": "Baik"
+    },
+    {
+     "value": 4,
+     "label": "Sangat Baik"
+    }
+   ]
+  },
+  {
+   "q": "Bagaimana pendapat saudara tentang sarana dan prasarana yang digunakan dalam pelayanan",
+   "options": [
+    {
+     "value": 1,
+     "label": "Tidak Sesuai"
+    },
+    {
+     "value": 2,
+     "label": "Kurang Sesuai"
+    },
+    {
+     "value": 3,
+     "label": "Sesuai"
+    },
+    {
+     "value": 4,
+     "label": "Sangat Sesuai"
+    }
+   ]
+  },
+  {
+   "q": "Bagaimana pendapat saudara tentang perilaku petugas dalam pelayanan terkait kesopanan dan keramahan",
+   "options": [
+    {
+     "value": 1,
+     "label": "Tidak Sopan dan Ramah"
+    },
+    {
+     "value": 2,
+     "label": "Kurang Sopan dan Ramah"
+    },
+    {
+     "value": 3,
+     "label": "Sopan dan Ramah"
+    },
+    {
+     "value": 4,
+     "label": "Sangat Sopan dan Ramah"
+    }
+   ]
+  }
+ ],
+ "pendidikan": [
+  {
+   "value": "4",
+   "label": "Tidak / Belum Sekolah"
+  },
+  {
+   "value": "5",
+   "label": "Belum Tamat SD/Sederajat"
+  },
+  {
+   "value": "6",
+   "label": "Tamat SD/Sederajat"
+  },
+  {
+   "value": "7",
+   "label": "SLTP/Sederajat"
+  },
+  {
+   "value": "8",
+   "label": "Diploma I/II"
+  },
+  {
+   "value": "9",
+   "label": "Akademi/Diploma III/Sarjana Muda"
+  },
+  {
+   "value": "10",
+   "label": "Diploma IV/Strata I"
+  },
+  {
+   "value": "11",
+   "label": "Strata II"
+  },
+  {
+   "value": "12",
+   "label": "Strata III"
+  }
+ ],
+ "pekerjaan": [
+  {
+   "value": "13",
+   "label": "Belum / Tidak Bekerja"
+  },
+  {
+   "value": "14",
+   "label": "Mengurus Rumah Tangga"
+  },
+  {
+   "value": "15",
+   "label": "Pelajar / Mahasiswa"
+  },
+  {
+   "value": "16",
+   "label": "Pensiunan"
+  },
+  {
+   "value": "17",
+   "label": "Pegawai Negeri Sipil (PNS)"
+  },
+  {
+   "value": "18",
+   "label": "Tentara Nasional Indonesia (TNI)"
+  },
+  {
+   "value": "19",
+   "label": "Kepolisian RI (POLRI)"
+  },
+  {
+   "value": "20",
+   "label": "Perdagangan"
+  },
+  {
+   "value": "21",
+   "label": "Petani / Pekebun"
+  }
+ ],
+ "introHtml": ""
+}

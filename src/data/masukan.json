@@ -1,0 +1,20 @@
+{
+ "items": [
+  {
+   "nama": "Deril Taum",
+   "jenis": "Aspirasi",
+   "date": "09 Juli 2024",
+   "pesan": "Mohon selalu update informasi data dinas ini, agar publik dapat mengikuti secara utuh perkembangan dinas ini terima kasih",
+   "balasan": "Baik terima kasih akan kami perhatikan.",
+   "tglBalasan": "09 Juli 2024"
+  },
+  {
+   "nama": "Desi Gili",
+   "jenis": "Pengaduan",
+   "date": "21 Juli 2022",
+   "pesan": "Pelayanan kurang baik untuk beberapa perangkat. Mohon ditingkatkan pelayanannya.",
+   "balasan": "Baik. Akan kami tindak lanjuti. Mohon maaf atas ketidaknyamanan nya klik disini untuk ke web cms datagoe",
+   "tglBalasan": "21 Juli 2022"
+  }
+ ]
+}

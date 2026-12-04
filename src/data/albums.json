@@ -1,0 +1,26 @@
+[
+ {
+  "id": 7,
+  "title": "Web Instansi",
+  "count": "4 Foto",
+  "cover": "/img/galeri/katfoto/01.jpg"
+ },
+ {
+  "id": 6,
+  "title": "Sistem Informasi Administrasi Desa (SIAD)",
+  "count": "1 Foto",
+  "cover": "/img/galeri/katfoto/02.jpg"
+ },
+ {
+  "id": 2,
+  "title": "Bidang Pembangunan",
+  "count": "2 Foto",
+  "cover": "/img/galeri/katfoto/03.jpg"
+ },
+ {
+  "id": 1,
+  "title": "Kegiatan Rutin",
+  "count": "6 Foto",
+  "cover": "/img/galeri/katfoto/04.jpg"
+ }
+]

@@ -1,0 +1,354 @@
+{
+ "headerBanners": [
+  {
+   "href": "https://desa-tanjakan-mekar.vercel.app/",
+   "title": "Dapatkan Full Source Code - Hanya di msoleh",
+   "img": "/img/banner/01.jpg"
+  },
+  {
+   "href": "https://desa-tanjakan-mekar.vercel.app/",
+   "title": "Stop Gratifikasi",
+   "img": "/img/banner/02.jpg"
+  }
+ ],
+ "heroBanners": [
+  {
+   "href": "survey/index.html",
+   "title": "Banner New",
+   "img": "/img/banner/03.jpg"
+  },
+  {
+   "href": "detail/lantik-karo-perencanaan-dan-organisasi-ini-pesan-menpora-amali/index.html",
+   "title": "Web Instansi",
+   "img": "/img/banner/04.jpg"
+  },
+  {
+   "href": "transparansi/index.html",
+   "title": "Dapatkan full source code",
+   "img": "/img/banner/05.jpg"
+  }
+ ],
+ "counters": [
+  {
+   "color": "#00a7e1",
+   "icon": "fa fa-university fa-4x",
+   "value": "49090",
+   "label": "SD",
+   "source": "Sekretariat"
+  },
+  {
+   "color": "#3ddc97",
+   "icon": "fas fa-chalkboard-teacher fa-4x",
+   "value": "564",
+   "label": "SMP",
+   "source": "Sekretariat"
+  },
+  {
+   "color": "#e4cc37",
+   "icon": "fas fa-child fa-4x",
+   "value": "331",
+   "label": "PAUD",
+   "source": "Sekretariat"
+  },
+  {
+   "color": "#f06543",
+   "icon": "fas fa-boxes fa-4x",
+   "value": "4312",
+   "label": "PKBM",
+   "source": "Sekretariat"
+  }
+ ],
+ "midBanners": [
+  {
+   "href": "index.html",
+   "title": "Sistem Informasi Pengungsi",
+   "img": "/img/banner/06.jpg"
+  },
+  {
+   "href": "https://desa-tanjakan-mekar.vercel.app/",
+   "title": "Tetap Terapkan Protokol Kesehatan",
+   "img": "/img/banner/07.jpg"
+  }
+ ],
+ "pegawaiHome": [
+  {
+   "id": 67,
+   "nama": "Budiman",
+   "foto": "/img/informasi/pegawai/01.jpg"
+  },
+  {
+   "id": 68,
+   "nama": "Wahyu Jatmiko",
+   "foto": "/img/informasi/pegawai/02.jpg"
+  },
+  {
+   "id": 69,
+   "nama": "Vian Taum",
+   "foto": "/img/informasi/pegawai/03.jpg"
+  },
+  {
+   "id": 70,
+   "nama": "Fournet Juang",
+   "foto": "/img/informasi/pegawai/04.jpg"
+  },
+  {
+   "id": 71,
+   "nama": "Desi gili",
+   "foto": "/img/informasi/pegawai/05.jpg"
+  },
+  {
+   "id": 72,
+   "nama": "Deril Taum",
+   "foto": "/img/informasi/pegawai/06.jpg"
+  },
+  {
+   "id": 73,
+   "nama": "Antonis Padua",
+   "foto": "/img/informasi/pegawai/07.jpg"
+  },
+  {
+   "id": 75,
+   "nama": "Andreas Fournet",
+   "foto": "/img/informasi/pegawai/08.jpg"
+  }
+ ],
+ "sections": [
+  {
+   "title": "LAYANAN",
+   "href": "layanan",
+   "img": "/img/section/01.jpg"
+  },
+  {
+   "title": "SURVEI",
+   "href": "survey",
+   "img": "/img/section/02.jpg"
+  },
+  {
+   "title": "AGENDA",
+   "href": "agenda",
+   "img": "/img/section/03.jpg"
+  },
+  {
+   "title": "BANK DATA",
+   "href": "bankdata",
+   "img": "/img/section/04.jpg"
+  },
+  {
+   "title": "PEGAWAI",
+   "href": "pegawai",
+   "img": "/img/section/05.jpg"
+  },
+  {
+   "title": "STRUKTUR",
+   "href": "struktur-organisasi",
+   "img": "/img/section/06.jpg"
+  },
+  {
+   "title": "VISI MISI",
+   "href": "visi-dan-misi",
+   "img": "/img/section/07.jpg"
+  },
+  {
+   "title": "WEB",
+   "href": "https://desa-tanjakan-mekar.vercel.app/",
+   "img": "/img/section/08.jpg"
+  }
+ ],
+ "ebookHome": [
+  {
+   "id": 8,
+   "title": "Ebook Author",
+   "thumb": "/img/ebook/thumb/01.jpg",
+   "pdf": "/file/bacabuku/01.pdf",
+   "category": "Informasi Publik"
+  },
+  {
+   "id": 7,
+   "title": "Internet Marketing",
+   "thumb": "/img/ebook/thumb/02.jpg",
+   "pdf": "/file/bacabuku/02.pdf",
+   "category": "Informasi Publik"
+  }
+ ],
+ "fotoHome": [
+  {
+   "id": 80,
+   "album": "Web Instansi",
+   "title": "Tampilan depan",
+   "img": "/img/galeri/foto/01.jpg",
+   "date": "Kamis, 05 Maret 2026"
+  },
+  {
+   "id": 79,
+   "album": "Web Instansi",
+   "title": "Konfigurasi",
+   "img": "/img/media/01.jpg",
+   "date": "Kamis, 05 Maret 2026"
+  },
+  {
+   "id": 77,
+   "album": "Kegiatan Rutin",
+   "title": "Tampilan Home NeoGoe",
+   "img": "/img/galeri/foto/02.jpg",
+   "date": "Selasa, 03 Maret 2026"
+  },
+  {
+   "id": 60,
+   "album": "Kegiatan Rutin",
+   "title": "Lembata",
+   "img": "/img/media/02.jpg",
+   "date": "Selasa, 25 April 2023"
+  },
+  {
+   "id": 59,
+   "album": "Web Instansi",
+   "title": "Tampilan Konfigurasi Versi awal Web Instansi",
+   "img": "/img/galeri/foto/03.jpg",
+   "date": "Sabtu, 16 April 2022"
+  },
+  {
+   "id": 58,
+   "album": "Web Instansi",
+   "title": "Tampilan Dashboard CMS versi lama",
+   "img": "/img/galeri/foto/04.jpg",
+   "date": "Sabtu, 16 April 2022"
+  }
+ ],
+ "kepala": {
+  "foto": "/img/konfigurasi/pimpinan/msoleh.png",
+  "nama": "Muhamad Soleh, S.Pdf",
+  "sambutan": "<div class=\"modal-body\">\n<div class=\"card-body p-0\">\n<p style=\"text-align:justify; \"><img class=\"img\" height=\"180\" src=\"/img/konfigurasi/pimpinan/1666974119_e6c4ee83f9e5204955fe.png\" style=\"float:left; padding: 8px;\"/> </p><p class=\"MsoNormal\"><span 14.56px;=\"\" center;\"=\"\" font-size:=\"\" open=\"\" sans\",=\"\" sans-serif;=\"\" style=\"color: rgb(80, 93, 105); font-family: Nunito, sans-serif; font-size: 16px;\" text-align:=\"\">Selamat datang di Website kami Dinas Pemuda Olahraga dan Kebudayaan Kabupaten Lembata, Website ini dimaksudkan sebagai sarana publikasi untuk memberikan Informasi dan gambaran Dinas Pemuda Olahraga dan Kebudayaan Kabupaten Lembata dalam Hal Publikasi kepada masyarakat. Melalui keberadaan website ini kiranya masyarakat dapat mengetahui seluruh informasi tentang Kebijakan Pemerintah Kabupaten Lembata pengelolaan sektor Kepemudaan dan Keolahragaan di wilayah Pemerintahan Kabupaten Lembata. </span><span \"=\"\" \",=\"\" 14.56px;=\"\" center;\"=\"\" font-size:=\"\" open=\"\" sans\",=\"\" sans-serif;=\"\" style=\"color: rgb(80, 93, 105); font-family: Nunito, sans-serif; font-size: 16px; border-width: 0px; border-style: solid; border-color: rgb(229, 231, 235);\" text-align:=\"\">Diharapkan website ini bisa dijadikan sebagai salah satu media komunikasi yang efektif, dapat memberi</span><span style=\"font-size: 16px;\">﻿</span><span \"=\"\" \",=\"\" 14.56px;=\"\" center;\"=\"\" font-size:=\"\" open=\"\" sans\",=\"\" sans-serif;=\"\" style=\"color: rgb(80, 93, 105); font-family: Nunito, sans-serif; font-size: 14.56px; border-width: 0px; border-style: solid; border-color: rgb(229, 231, 235);\" text-align:=\"\"><span style=\"font-size: 16px;\">kan informasi, layanan yang akurat dan akuntabel untuk membangun </span><span lang=\"EN-US\" style=\"border-width: 0px; border-style: solid; border-color: rgb(229, 231, 235); font-size: 16px;\">olahraga</span><span style=\"font-size: 16px;\"> di Kabupaten </span><span lang=\"EN-US\" style=\"border-width: 0px; border-style: solid; border-color: rgb(229, 231, 235); font-size: 16px;\">Lembata</span><span style=\"font-size: 16px;\">. </span></span></p><p class=\"MsoNormal\"><span 14.56px;=\"\" center;\"=\"\" font-size:=\"\" open=\"\" sans\",=\"\" sans-serif;=\"\" style=\"color: rgb(80, 93, 105); font-family: Nunito, sans-serif; font-size: 16px;\" text-align:=\"\">Dan sebagai wujud rasa tanggungjawab kami dalam rangka meningkatkan pelayanan kepada masyarakat, maka kami adakan website dinas ini. Kritik dan saran terhadap kekurangan dan kesalahan yang ada sangat kami harapkan guna penyempurnaan Website ini dimasa akan datang. Semoga Website ini memberikan manfaat bagi kita semua. Terima Kasih..!</span></p><p></p>\n</div>\n</div>"
+ },
+ "infografisHome": [
+  {
+   "id": 4,
+   "img": "/img/informasi/infografis/01.jpg"
+  },
+  {
+   "id": 2,
+   "img": "/img/informasi/infografis/02.jpeg"
+  },
+  {
+   "id": 6,
+   "img": "/img/informasi/infografis/03.jpeg"
+  },
+  {
+   "id": 3,
+   "img": "/img/informasi/infografis/04.jpeg"
+  },
+  {
+   "id": 7,
+   "img": "/img/informasi/infografis/05.jpg"
+  },
+  {
+   "id": 1,
+   "img": "/img/informasi/infografis/06.jpg"
+  },
+  {
+   "id": 5,
+   "img": "/img/informasi/infografis/07.png"
+  },
+  {
+   "id": 9,
+   "img": "/img/informasi/infografis/08.png"
+  },
+  {
+   "id": 38,
+   "img": "/img/informasi/infografis/09.png"
+  }
+ ],
+ "poll": {
+  "question": "Bagaimanakah menurut Anda dengan Pelayanan dan Kinerja Web Instansi ?",
+  "options": [
+   {
+    "id": 2,
+    "label": "Sangat Baik"
+   },
+   {
+    "id": 3,
+    "label": "Baik"
+   },
+   {
+    "id": 4,
+    "label": "Cukup Baik"
+   },
+   {
+    "id": 6,
+    "label": "Belum Tahu"
+   }
+  ]
+ },
+ "agendaHome": [
+  {
+   "id": 33,
+   "title": "Launching Web versi 6.0 terbaru",
+   "dari": "16 Maret 2026",
+   "sampai": "16 Maret 2026",
+   "tempat": "Tangerang"
+  },
+  {
+   "id": 32,
+   "title": "Launching Web versi 5.3 terbaru",
+   "dari": "30 Juni 2025",
+   "sampai": "02 Juli 2025",
+   "tempat": "Tangerang"
+  },
+  {
+   "id": 19,
+   "title": "Launching Template Admin Web Instansi",
+   "dari": "06 Februari 2025",
+   "sampai": "06 Februari 2025",
+   "tempat": "Tangerang"
+  },
+  {
+   "id": 17,
+   "title": "Launching Web versi baru",
+   "dari": "29 Oktober 2023",
+   "sampai": "29 Oktober 2023",
+   "tempat": "Rajeg - Tangerang"
+  },
+  {
+   "id": 16,
+   "title": "Rilis Web Instansi Ver. 4.0",
+   "dari": "02 Agustus 2023",
+   "sampai": "17 Agustus 2023",
+   "tempat": "Rajeg - Tangerang"
+  }
+ ],
+ "quote": "“Mewujudkan Kabupaten Tangerang sebagai <i style=\"color:#AC0C0C;\">kota budaya</i> yang Modern, Tangguh, Gesit, Kreatif dan Sejahtera”",
+ "mapSrc": "https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d15868.838416887245!2d106.532609!3d-6.1024512!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e41ff38cdee3d79%3A0xa8ebc179ed208332!2sWarung%20Emak%20Ati!5e0!3m2!1sid!2sid!4v1783157829397!5m2!1sid!2sid",
+ "links": [
+  {
+   "name": "Web Software",
+   "href": "https://desa-tanjakan-mekar.vercel.app/",
+   "img": "/img/linkterkait/01.jpg"
+  },
+  {
+   "name": "OSS",
+   "href": "https://oss.go.id/",
+   "img": "/img/linkterkait/02.jpg"
+  },
+  {
+   "name": "PojokNesia",
+   "href": "https://pojoknesia.com/",
+   "img": "/img/linkterkait/03.jpg"
+  },
+  {
+   "name": "Sicantik Cloud",
+   "href": "https://sicantik.go.id/",
+   "img": "/img/linkterkait/04.jpg"
+  },
+  {
+   "name": "Kominfo",
+   "href": "https://www.kominfo.go.id/",
+   "img": "/img/linkterkait/05.jpg"
+  },
+  {
+   "name": "LAPOR.GO.ID",
+   "href": "https://lapor.go.id/",
+   "img": "/img/linkterkait/06.jpg"
+  }
+ ],
+ "footerText": "Desa Tanjakan Mekar adalah desa yang sejuk, aman, damai dan sentosa dan desa kami terus melakukan perbaikan demi kesejahteraan masyarakat.",
+ "contactHtml": "Website Desa Tanjakan Mekar | . Jungkel, Desa Tanjakan Mekar RT.12/RW.5, Kec. Rajeg, Kab.Tangerang - Banten 15540<br/> No. Telp: +62887433130861 | Email : <a class=\"text-light\" href=\"mailto:solehudinz3692@gmail.com?subject=KONTAK%20KAMI\" style=\"font-size: 14px;\">solehudinz3692@gmail.com</a>"
+}

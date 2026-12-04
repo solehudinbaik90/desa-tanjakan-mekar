@@ -1,0 +1,74 @@
+[
+ {
+  "id": 67,
+  "nama": "Budiman",
+  "jabatan": "Kepala Bagian Hukum",
+  "foto": "/img/informasi/pegawai/01.jpg",
+  "nip": "",
+  "alamat": "",
+  "telp": ""
+ },
+ {
+  "id": 68,
+  "nama": "Wahyu Jatmiko",
+  "jabatan": "Kepala Bagian Komunikasi",
+  "foto": "/img/informasi/pegawai/02.jpg",
+  "nip": "",
+  "alamat": "",
+  "telp": ""
+ },
+ {
+  "id": 69,
+  "nama": "Vian Taum",
+  "jabatan": "Staf",
+  "foto": "/img/informasi/pegawai/03.jpg",
+  "nip": "",
+  "alamat": "",
+  "telp": ""
+ },
+ {
+  "id": 70,
+  "nama": "Fournet Juang",
+  "jabatan": "Staf",
+  "foto": "/img/informasi/pegawai/04.jpg",
+  "nip": "",
+  "alamat": "",
+  "telp": ""
+ },
+ {
+  "id": 71,
+  "nama": "Desi gili",
+  "jabatan": "Staf",
+  "foto": "/img/informasi/pegawai/05.jpg",
+  "nip": "",
+  "alamat": "",
+  "telp": ""
+ },
+ {
+  "id": 72,
+  "nama": "Deril Taum",
+  "jabatan": "Kepala Programmer",
+  "foto": "/img/informasi/pegawai/06.jpg",
+  "nip": "",
+  "alamat": "",
+  "telp": ""
+ },
+ {
+  "id": 73,
+  "nama": "Antonis Padua",
+  "jabatan": "",
+  "foto": "/img/informasi/pegawai/07.jpg",
+  "nip": "",
+  "alamat": "",
+  "telp": ""
+ },
+ {
+  "id": 75,
+  "nama": "Andreas Fournet",
+  "jabatan": "",
+  "foto": "/img/informasi/pegawai/08.jpg",
+  "nip": "",
+  "alamat": "",
+  "telp": ""
+ }
+]

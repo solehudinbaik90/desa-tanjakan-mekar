@@ -1,0 +1,74 @@
+[
+ {
+  "title": "UNDANG-UNDANG",
+  "items": [
+   {
+    "title": "UNDANG-UNDANG KEARSIPAN",
+    "docs": [
+     {
+      "title": "Undang-undang kearsipan no 22",
+      "file": "/file/download_produkhukum/01.pdf"
+     },
+     {
+      "title": "Undang -Undang No 30",
+      "file": "/file/download_produkhukum/01.txt"
+     },
+     {
+      "title": "Undang-undang no 50",
+      "file": "/file/download_produkhukum/02.txt"
+     }
+    ]
+   },
+   {
+    "title": "UNDANG-UNDANG KOMUNIKASI",
+    "docs": [
+     {
+      "title": "Undang-undang Komunikasi no 1",
+      "file": "/file/download_produkhukum/03.txt"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": "PERATURAN GUBERNUR",
+  "items": [
+   {
+    "title": "",
+    "docs": [
+     {
+      "title": "Pergub Perpustakaan 13 Tahun 2019",
+      "file": "/file/download_produkhukum/02.pdf"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": "PERATURAN DAERAH",
+  "items": [
+   {
+    "title": "",
+    "docs": [
+     {
+      "title": "Perda Perpustakaan 12 Tahun 2019",
+      "file": "/file/download_produkhukum/04.txt"
+     },
+     {
+      "title": "Perda Kearsipan 2021",
+      "file": "/file/download_produkhukum/05.txt"
+     }
+    ]
+   },
+   {
+    "title": "Perda 2",
+    "docs": [
+     {
+      "title": "Isi Perda 2",
+      "file": "/file/download_produkhukum/01.png"
+     }
+    ]
+   }
+  ]
+ }
+]

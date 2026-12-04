@@ -1,0 +1,34 @@
+[
+ {
+  "id": 8,
+  "category": "Informasi Publik",
+  "thumb": "/img/ebook/thumb/01.jpg",
+  "pdf": "/file/bacabuku/01.pdf",
+  "title": "Ebook Author"
+ },
+ {
+  "id": 7,
+  "category": "Informasi Publik",
+  "thumb": "/img/ebook/thumb/02.jpg",
+  "pdf": "/file/bacabuku/02.pdf",
+  "title": "Internet Marketing"
+ },
+ {
+  "id": 6,
+  "category": "Cerita Rakyat",
+  "thumb": "/img/ebook/thumb/03.jpg",
+  "pdf": "/file/bacabuku/03.pdf"
+ },
+ {
+  "id": 5,
+  "category": "Informasi Publik",
+  "thumb": "/img/ebook/thumb/04.jpg",
+  "pdf": "/file/bacabuku/04.pdf"
+ },
+ {
+  "id": 2,
+  "category": "Informasi Publik",
+  "thumb": "/img/ebook/thumb/05.jpg",
+  "pdf": "/file/bacabuku/05.pdf"
+ }
+]
