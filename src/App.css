@@ -1,0 +1,29 @@
+/* Penyesuaian di atas CSS template asli plus3 */
+.pointer { cursor: pointer; }
+a.pointer, .pointer a { text-decoration: none; }
+
+/* teks berjalan pengumuman (pengganti <marquee>) */
+.ann-marquee { overflow: hidden; white-space: nowrap; width: 100%; }
+.ann-marquee__track { display: inline-block; white-space: nowrap; animation: ann-scroll 45s linear infinite; }
+.ann-marquee__group { display: inline-block; }
+@keyframes ann-scroll { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+
+/* sidebar menempel saat scroll (pengganti theiaStickySidebar) */
+@media (min-width: 992px) {
+  .theiaStickySidebar { position: sticky; top: 70px; max-height: calc(100vh - 80px); overflow-y: auto; scrollbar-width: thin; }
+}
+
+/* modal */
+.modal-body { max-height: 70vh; overflow-y: auto; }
+.modal-backdrop.show { opacity: 0.5; }
+
+/* peta responsif */
+.map-responsive iframe { width: 100%; border: 0; }
+
+/* slider: pastikan track tidak menumpuk */
+.slick-slider .slick-track::before, .slick-slider .slick-track::after { display: none; }
+.slick-slider .slick-slide img { max-width: 100%; }
+.jl-eb-slider .slick-dots { position: absolute; }
+
+/* gambar tidak melebihi kontainer */
+.post_content img { max-width: 100%; height: auto; }
