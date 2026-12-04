@@ -83,9 +83,10 @@ export default function Header() {
   const desk = useSticky(menuRef)
   const mob = useSticky(quickRef)
   const banners = getHome().headerBanners
-  const blank = desk.sticky ? desk.height : mob.sticky ? mob.height : 0
+  const blank = Math.max(desk.sticky ? desk.height : 0, mob.sticky ? mob.height : 0)
 
   return (
+    <>
     <header className="header-wraper jl_header_magazine_style two_header_top_style header_layout_style3_custom jl_cus_top_share">
       <div className="header_top_bar_wrapper">
         <div className="container">
@@ -144,22 +145,22 @@ export default function Header() {
           </div>
         </div>
       </div>
-
-      {/* Menu geser horizontal (mobile) */}
-      <div ref={quickRef} className={`d-block d-sm-none scrollmenu jl_menu_sticky jl_stick ${mob.sticky ? 'jl_sticky' : ''}`}>
-        <div className="menu-primary-container navigation_wrapper">
-          <ul className="jl_main_menu">
-            {quickMenu.map((m) => (
-              <li className={`menu-item ${pathname === m.to ? 'current-menu-item current_page_item' : ''}`} key={m.to}>
-                <Link to={m.to}>
-                  {m.label}
-                  <span className="border-menu" />
-                </Link>
-              </li>
-            ))}
-          </ul>
-        </div>
-      </div>
     </header>
+    {/* Menu geser horizontal (mobile) */}
+    <div ref={quickRef} className={`d-block d-sm-none scrollmenu jl_menu_sticky jl_stick ${mob.sticky ? 'jl_sticky' : ''}`}>
+      <div className="menu-primary-container navigation_wrapper">
+        <ul id="mainmenu" className="jl_main_menu">
+          {quickMenu.map((m) => (
+            <li className="menu-item current-menu-item current_page_item" key={m.to}>
+              <Link to={m.to}>
+                {m.label}
+                <span className="border-menu" />
+              </Link>
+            </li>
+          ))}
+        </ul>
+      </div>
+    </div>
+    </>
   )
 }
