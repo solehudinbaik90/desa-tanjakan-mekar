@@ -57,7 +57,7 @@ export default function ArticleView({ title, category, categoryTo, author, autho
                                   alt=""
                                   className="pic alignnone photo"
                                   style={{ maxWidth: 30 }}
-                                  src="https://plus3.datagoe.com/public/img/user/1649394521_dd7f9ba3dc6b70c44beb.png"
+                                  src="/img/user/msoleh.png"
                                   onError={imgFallback}
                                 />
                               </Link>
@@ -108,11 +108,11 @@ export default function ArticleView({ title, category, categoryTo, author, autho
           </div>
           <div className="clearfix" />
           <br />
-          <a href="https://datagoe.com/" target="_blank" rel="noreferrer" title="Dapatkan full source code Asli ">
+          <a href="https://desa-tanjakan-mekar.vercel.app" target="_blank" rel="noreferrer" title="Dapatkan full source code Asli ">
             <img
               alt="Dapatkan full source code Asli "
               className="img-fluid position-relative rounded"
-              src="https://plus3.datagoe.com/public/img/banner/1751101798_7249ef93f0a33ab43750.png"
+              src="/img/banner/2.jpg"
               style={{ width: '100%', height: 'auto' }}
               onError={(e) => (e.currentTarget.style.display = 'none')}
             />
