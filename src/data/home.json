@@ -1,29 +1,29 @@
 {
  "headerBanners": [
   {
-   "href": "https://desa-tanjakan-mekar.vercel.app/",
+   "href": "/",
    "title": "Dapatkan Full Source Code - Hanya di msoleh",
    "img": "/img/banner/01.jpg"
   },
   {
-   "href": "https://desa-tanjakan-mekar.vercel.app/",
+   "href": "/",
    "title": "Stop Gratifikasi",
    "img": "/img/banner/02.jpg"
   }
  ],
  "heroBanners": [
   {
-   "href": "survey/index.html",
+   "href": "/",
    "title": "Banner New",
    "img": "/img/banner/03.jpg"
   },
   {
-   "href": "detail/lantik-karo-perencanaan-dan-organisasi-ini-pesan-menpora-amali/index.html",
+   "href": "/",
    "title": "Web Instansi",
    "img": "/img/banner/04.jpg"
   },
   {
-   "href": "transparansi/index.html",
+   "href": "/",
    "title": "Dapatkan full source code",
    "img": "/img/banner/05.jpg"
   }
@@ -60,12 +60,12 @@
  ],
  "midBanners": [
   {
-   "href": "index.html",
+   "href": "/",
    "title": "Sistem Informasi Pengungsi",
    "img": "/img/banner/06.jpg"
   },
   {
-   "href": "https://desa-tanjakan-mekar.vercel.app/",
+   "href": "/",
    "title": "Tetap Terapkan Protokol Kesehatan",
    "img": "/img/banner/07.jpg"
   }
@@ -216,8 +216,8 @@
  ],
  "kepala": {
   "foto": "/img/konfigurasi/pimpinan/msoleh.png",
-  "nama": "Muhamad Soleh, S.Pdf",
-  "sambutan": "<div class=\"modal-body\">\n<div class=\"card-body p-0\">\n<p style=\"text-align:justify; \"><img class=\"img\" height=\"180\" src=\"/img/konfigurasi/pimpinan/1666974119_e6c4ee83f9e5204955fe.png\" style=\"float:left; padding: 8px;\"/> </p><p class=\"MsoNormal\"><span 14.56px;=\"\" center;\"=\"\" font-size:=\"\" open=\"\" sans\",=\"\" sans-serif;=\"\" style=\"color: rgb(80, 93, 105); font-family: Nunito, sans-serif; font-size: 16px;\" text-align:=\"\">Selamat datang di Website kami Dinas Pemuda Olahraga dan Kebudayaan Kabupaten Lembata, Website ini dimaksudkan sebagai sarana publikasi untuk memberikan Informasi dan gambaran Dinas Pemuda Olahraga dan Kebudayaan Kabupaten Lembata dalam Hal Publikasi kepada masyarakat. Melalui keberadaan website ini kiranya masyarakat dapat mengetahui seluruh informasi tentang Kebijakan Pemerintah Kabupaten Lembata pengelolaan sektor Kepemudaan dan Keolahragaan di wilayah Pemerintahan Kabupaten Lembata. </span><span \"=\"\" \",=\"\" 14.56px;=\"\" center;\"=\"\" font-size:=\"\" open=\"\" sans\",=\"\" sans-serif;=\"\" style=\"color: rgb(80, 93, 105); font-family: Nunito, sans-serif; font-size: 16px; border-width: 0px; border-style: solid; border-color: rgb(229, 231, 235);\" text-align:=\"\">Diharapkan website ini bisa dijadikan sebagai salah satu media komunikasi yang efektif, dapat memberi</span><span style=\"font-size: 16px;\">﻿</span><span \"=\"\" \",=\"\" 14.56px;=\"\" center;\"=\"\" font-size:=\"\" open=\"\" sans\",=\"\" sans-serif;=\"\" style=\"color: rgb(80, 93, 105); font-family: Nunito, sans-serif; font-size: 14.56px; border-width: 0px; border-style: solid; border-color: rgb(229, 231, 235);\" text-align:=\"\"><span style=\"font-size: 16px;\">kan informasi, layanan yang akurat dan akuntabel untuk membangun </span><span lang=\"EN-US\" style=\"border-width: 0px; border-style: solid; border-color: rgb(229, 231, 235); font-size: 16px;\">olahraga</span><span style=\"font-size: 16px;\"> di Kabupaten </span><span lang=\"EN-US\" style=\"border-width: 0px; border-style: solid; border-color: rgb(229, 231, 235); font-size: 16px;\">Lembata</span><span style=\"font-size: 16px;\">. </span></span></p><p class=\"MsoNormal\"><span 14.56px;=\"\" center;\"=\"\" font-size:=\"\" open=\"\" sans\",=\"\" sans-serif;=\"\" style=\"color: rgb(80, 93, 105); font-family: Nunito, sans-serif; font-size: 16px;\" text-align:=\"\">Dan sebagai wujud rasa tanggungjawab kami dalam rangka meningkatkan pelayanan kepada masyarakat, maka kami adakan website dinas ini. Kritik dan saran terhadap kekurangan dan kesalahan yang ada sangat kami harapkan guna penyempurnaan Website ini dimasa akan datang. Semoga Website ini memberikan manfaat bagi kita semua. Terima Kasih..!</span></p><p></p>\n</div>\n</div>"
+  "nama": "Muhamad Soleh, S.Pd",
+  "sambutan": "<div class=\"modal-body\">\n<div class=\"card-body p-0\">\n<p style=\"text-align:justify; \"><img class=\"img\" height=\"180\" src=\"/img/konfigurasi/pimpinan/msoleh.png\" style=\"float:left; padding: 8px;\"/> </p><p class=\"MsoNormal\"><span 14.56px;=\"\" center;\"=\"\" font-size:=\"\" open=\"\" sans\",=\"\" sans-serif;=\"\" style=\"color: rgb(80, 93, 105); font-family: Nunito, sans-serif; font-size: 16px;\" text-align:=\"\">Selamat datang di Website kami Dinas Pemuda Olahraga dan Kebudayaan Kabupaten Lembata, Website ini dimaksudkan sebagai sarana publikasi untuk memberikan Informasi dan gambaran Dinas Pemuda Olahraga dan Kebudayaan Kabupaten Lembata dalam Hal Publikasi kepada masyarakat. Melalui keberadaan website ini kiranya masyarakat dapat mengetahui seluruh informasi tentang Kebijakan Pemerintah Kabupaten Lembata pengelolaan sektor Kepemudaan dan Keolahragaan di wilayah Pemerintahan Kabupaten Lembata. </span><span \"=\"\" \",=\"\" 14.56px;=\"\" center;\"=\"\" font-size:=\"\" open=\"\" sans\",=\"\" sans-serif;=\"\" style=\"color: rgb(80, 93, 105); font-family: Nunito, sans-serif; font-size: 16px; border-width: 0px; border-style: solid; border-color: rgb(229, 231, 235);\" text-align:=\"\">Diharapkan website ini bisa dijadikan sebagai salah satu media komunikasi yang efektif, dapat memberi</span><span style=\"font-size: 16px;\">﻿</span><span \"=\"\" \",=\"\" 14.56px;=\"\" center;\"=\"\" font-size:=\"\" open=\"\" sans\",=\"\" sans-serif;=\"\" style=\"color: rgb(80, 93, 105); font-family: Nunito, sans-serif; font-size: 14.56px; border-width: 0px; border-style: solid; border-color: rgb(229, 231, 235);\" text-align:=\"\"><span style=\"font-size: 16px;\">kan informasi, layanan yang akurat dan akuntabel untuk membangun </span><span lang=\"EN-US\" style=\"border-width: 0px; border-style: solid; border-color: rgb(229, 231, 235); font-size: 16px;\">olahraga</span><span style=\"font-size: 16px;\"> di Kabupaten </span><span lang=\"EN-US\" style=\"border-width: 0px; border-style: solid; border-color: rgb(229, 231, 235); font-size: 16px;\">Lembata</span><span style=\"font-size: 16px;\">. </span></span></p><p class=\"MsoNormal\"><span 14.56px;=\"\" center;\"=\"\" font-size:=\"\" open=\"\" sans\",=\"\" sans-serif;=\"\" style=\"color: rgb(80, 93, 105); font-family: Nunito, sans-serif; font-size: 16px;\" text-align:=\"\">Dan sebagai wujud rasa tanggungjawab kami dalam rangka meningkatkan pelayanan kepada masyarakat, maka kami adakan website dinas ini. Kritik dan saran terhadap kekurangan dan kesalahan yang ada sangat kami harapkan guna penyempurnaan Website ini dimasa akan datang. Semoga Website ini memberikan manfaat bagi kita semua. Terima Kasih..!</span></p><p></p>\n</div>\n</div>"
  },
  "infografisHome": [
   {
@@ -320,7 +320,7 @@
  "links": [
   {
    "name": "Web Software",
-   "href": "https://desa-tanjakan-mekar.vercel.app/",
+   "href": "/",
    "img": "/img/linkterkait/01.jpg"
   },
   {
