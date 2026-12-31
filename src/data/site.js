@@ -13,7 +13,7 @@ export const site = {
     { key: 'facebook', icon: 'jli-facebook', url: 'https://www.facebook.com/soleh.muhamad' },
     { key: 'twitter', icon: 'jli-twitter', url: 'https://x.com/msoleh19' },
     { key: 'instagram', icon: 'jli-instagram', url: 'https://instagram.com/msoleh321/' },
-    { key: 'youtube', icon: 'jli-youtube', url: 'https://www.youtube.com/c/datagoe' },
+    { key: 'youtube', icon: 'jli-youtube', url: 'https://www.youtube.com/@solehudin-p9j' },
   ],
   footerLinks: [
     { label: 'Redaksi', to: '/page/redaksi' },
@@ -91,7 +91,7 @@ export const extraPages = {
     views: 120,
     img: '',
     content:
-      '<p style="text-align: justify;"><b>Penanggung Jawab:</b> Kepala Dinas<br/><b>Pemimpin Redaksi:</b> MSoleh<br/><b>Redaktur:</b> Tim Redaksi Content Management System (CMS)<br/><b>Alamat:</b> Jln. RS Bukit - Lembata Waikomo, Kabupaten Lembata, Provinsi Nusa Tenggara Timur<br/><b>Email:</b> layanan@datagoe.com</p>',
+      '<p style="text-align: justify;"><b>Penanggung Jawab:</b> Kepala Dinas<br/><b>Pemimpin Redaksi:</b> MSoleh<br/><b>Redaktur:</b> Tim Redaksi Desa Tanjakan Mekar<br/><b>Alamat:</b> Kampung Jungkel Desa Tanjakan Mekar Rt.12/Rw.5 - Kecamatan Rajeg, Kabupaten Banten, Provinsi Banten<br/><b>Email:</b> solehudinz3692@gmail.com</p>',
   },
   'syarat-dan-kondisi': {
     slug: 'syarat-dan-kondisi',
