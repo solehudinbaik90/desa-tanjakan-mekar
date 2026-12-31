@@ -1,74 +1,74 @@
 [
  {
   "id": 67,
-  "nama": "Budiman",
+  "nama": "Ahmad",
   "jabatan": "Kepala Bagian Hukum",
   "foto": "/img/informasi/pegawai/01.jpg",
-  "nip": "",
-  "alamat": "",
-  "telp": ""
+  "nip": "123456789",
+  "alamat": "Tanjakan Mekar",
+  "telp": "0887433130861"
  },
  {
   "id": 68,
-  "nama": "Wahyu Jatmiko",
+  "nama": "Siti",
   "jabatan": "Kepala Bagian Komunikasi",
   "foto": "/img/informasi/pegawai/02.jpg",
-  "nip": "",
-  "alamat": "",
-  "telp": ""
+  "nip": "123456789",
+  "alamat": "Tanjakan Mekar",
+  "telp": "0887433130861"
  },
  {
   "id": 69,
-  "nama": "Vian Taum",
+  "nama": "Munaroh",
   "jabatan": "Staf",
   "foto": "/img/informasi/pegawai/03.jpg",
-  "nip": "",
-  "alamat": "",
-  "telp": ""
+  "nip": "123456789",
+  "alamat": "Tanjakan Mekar",
+  "telp": "0887433130861"
  },
  {
   "id": 70,
-  "nama": "Fournet Juang",
+  "nama": "Cecep",
   "jabatan": "Staf",
   "foto": "/img/informasi/pegawai/04.jpg",
-  "nip": "",
-  "alamat": "",
-  "telp": ""
+  "nip": "123456789",
+  "alamat": "Tanjakan Mekar",
+  "telp": "0887433130861"
  },
  {
   "id": 71,
-  "nama": "Desi gili",
+  "nama": "Agus",
   "jabatan": "Staf",
   "foto": "/img/informasi/pegawai/05.jpg",
-  "nip": "",
-  "alamat": "",
-  "telp": ""
+  "nip": "123456789",
+  "alamat": "Tanjakan Mekar",
+  "telp": "0887433130861"
  },
  {
   "id": 72,
-  "nama": "Deril Taum",
+  "nama": "Saepul",
   "jabatan": "Kepala Programmer",
   "foto": "/img/informasi/pegawai/06.jpg",
-  "nip": "",
-  "alamat": "",
-  "telp": ""
+  "nip": "123456789",
+  "alamat": "Tanjakan Mekar",
+  "telp": "0887433130861"
  },
  {
   "id": 73,
-  "nama": "Antonis Padua",
-  "jabatan": "",
+  "nama": "Fajar",
+  "jabatan": "Staf",
   "foto": "/img/informasi/pegawai/07.jpg",
-  "nip": "",
-  "alamat": "",
-  "telp": ""
+  "nip": "123456789",
+  "alamat": "Tanjakan Mekar",
+  "telp": "0887433130861"
  },
  {
   "id": 75,
-  "nama": "Andreas Fournet",
-  "jabatan": "",
+  "nama": "Rasyid",
+  "jabatan": "Staf",
   "foto": "/img/informasi/pegawai/08.jpg",
-  "nip": "",
-  "alamat": "",
-  "telp": ""
+  "nip": "123456789",
+  "alamat": "Tanjakan Mekar",
+  "telp": "0887433130861"
  }
 ]
